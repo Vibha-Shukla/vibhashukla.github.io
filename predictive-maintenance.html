@@ -309,6 +309,277 @@
   </ul>
 </section>
 
+      
+<section class="architecture-section">
+  <style>
+    .architecture-section {
+      font-family: Arial, sans-serif;
+      color: #243247;
+      max-width: 1100px;
+      margin: 35px auto;
+      padding: 20px;
+    }
+
+    .architecture-section h2 {
+      text-align: center;
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .architecture-intro {
+      text-align: center;
+      color: #64748b;
+      line-height: 1.6;
+      margin: 0 auto 28px;
+      max-width: 780px;
+    }
+
+    .arch-layer {
+      border: 1px solid #dbe3ee;
+      border-radius: 12px;
+      padding: 18px;
+      margin: 14px 0;
+      background: #f8fafc;
+    }
+
+    .arch-layer h3 {
+      text-align: center;
+      font-size: 16px;
+      margin: 0 0 14px;
+      color: #334155;
+      text-transform: uppercase;
+      letter-spacing: .7px;
+    }
+
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .arch-card {
+      background: #ffffff;
+      border: 1px solid #d6dfeb;
+      border-radius: 9px;
+      padding: 15px 12px;
+      text-align: center;
+      min-width: 0;
+    }
+
+    .arch-card h4 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: #174a78;
+    }
+
+    .arch-card p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #64748b;
+    }
+
+    .arch-arrow {
+      text-align: center;
+      color: #64748b;
+      font-size: 25px;
+      line-height: 1;
+      padding: 2px;
+    }
+
+    .ai-layer {
+      background: #eff6ff;
+      border-color: #bfdbfe;
+    }
+
+    .integration-layer {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+    }
+
+    .experience-layer {
+      background: #f5f3ff;
+      border-color: #ddd6fe;
+    }
+
+    .governance-layer {
+      background: #fff7ed;
+      border-color: #fed7aa;
+    }
+
+    .arch-note {
+      font-size: 12px;
+      color: #64748b;
+      text-align: center;
+      line-height: 1.5;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 700px) {
+      .arch-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .architecture-section {
+        padding: 12px;
+      }
+
+      .architecture-section h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+
+  <h2>AI-Powered Enterprise Asset Intelligence Architecture</h2>
+
+  <p class="architecture-intro">
+    A conceptual product architecture combining enterprise asset data,
+    predictive machine learning, retrieval-augmented generation (RAG),
+    and enterprise integration to support informed asset lifecycle decisions.
+  </p>
+
+  <!-- DATA SOURCES -->
+  <div class="arch-layer">
+    <h3>1. Enterprise Data Sources</h3>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <h4>Asset Management Systems</h4>
+        <p>Asset registers, equipment details, lifecycle and maintenance history</p>
+      </div>
+      <div class="arch-card">
+        <h4>IoT &amp; Operational Data</h4>
+        <p>Equipment telemetry, operating conditions and performance indicators</p>
+      </div>
+      <div class="arch-card">
+        <h4>Enterprise Knowledge</h4>
+        <p>Asset manuals, technical documentation and maintenance procedures</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="arch-arrow">↓</div>
+
+  <!-- DATA FOUNDATION -->
+  <div class="arch-layer">
+    <h3>2. Data Integration &amp; Processing</h3>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <h4>Data Integration</h4>
+        <p>Connectors, APIs and enterprise data ingestion</p>
+      </div>
+      <div class="arch-card">
+        <h4>Data Preparation</h4>
+        <p>Data validation, preprocessing and feature engineering</p>
+      </div>
+      <div class="arch-card">
+        <h4>Knowledge Indexing</h4>
+        <p>Document processing, embeddings and vector indexing</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="arch-arrow">↓</div>
+
+  <!-- AI CAPABILITIES -->
+  <div class="arch-layer ai-layer">
+    <h3>3. AI &amp; Intelligence Services</h3>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <h4>Predictive Analytics</h4>
+        <p>
+          XGBoost model<br>
+          Asset risk assessment<br>
+          Operate-versus-replace insights
+        </p>
+      </div>
+      <div class="arch-card">
+        <h4>RAG Knowledge Assistant</h4>
+        <p>
+          Azure AI Search<br>
+          LangChain<br>
+          OpenAI GPT-4.0
+        </p>
+      </div>
+      <div class="arch-card">
+        <h4>AI Evaluation</h4>
+        <p>
+          Model performance<br>
+          Response relevance<br>
+          Groundedness and quality
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="arch-arrow">↓</div>
+
+  <!-- INTEGRATION -->
+  <div class="arch-layer integration-layer">
+    <h3>4. Enterprise Integration Layer</h3>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <h4>MCP Integration</h4>
+        <p>Model Context Protocol requirements and validated integration</p>
+      </div>
+      <div class="arch-card">
+        <h4>API &amp; Tool Connectivity</h4>
+        <p>Controlled access to enterprise data and supported actions</p>
+      </div>
+      <div class="arch-card">
+        <h4>Security &amp; Access</h4>
+        <p>Authentication, authorization and permission-aware access</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="arch-arrow">↓</div>
+
+  <!-- PRODUCT EXPERIENCE -->
+  <div class="arch-layer experience-layer">
+    <h3>5. Product Experience &amp; Decision Support</h3>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <h4>Asset Intelligence Dashboard</h4>
+        <p>Asset health, risk indicators and maintenance insights</p>
+      </div>
+      <div class="arch-card">
+        <h4>Conversational Assistant</h4>
+        <p>Contextual answers from asset manuals and technical knowledge</p>
+      </div>
+      <div class="arch-card">
+        <h4>Lifecycle Decisions</h4>
+        <p>Operate, repair or replace decision support for asset managers</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOVERNANCE -->
+  <div class="arch-layer governance-layer">
+    <h3>Cross-Cutting Product Controls</h3>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <h4>AI Governance</h4>
+        <p>Human oversight, explainability and responsible AI practices</p>
+      </div>
+      <div class="arch-card">
+        <h4>Monitoring &amp; Observability</h4>
+        <p>Model drift, service health, errors and usage monitoring</p>
+      </div>
+      <div class="arch-card">
+        <h4>Product Performance</h4>
+        <p>Adoption, decision effectiveness, downtime and cost indicators</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="arch-note">
+    Conceptual architecture for portfolio illustration. Technology labels
+    identify solution components discussed in the case study; not every
+    component represents a personally developed or independently verified
+    production implementation.
+  </p>
+</section>
+
       <section>
         <h2>Key tradeoff: precision versus recall</h2>
         <div class="highlight">
