@@ -197,6 +197,88 @@
 
       .hero { padding: 58px 0 42px; }
     }
+    .kpi-section {
+  max-width: 950px;
+  margin: 35px auto;
+  font-family: Arial, sans-serif;
+  color: #263445;
+}
+
+.kpi-section h2 {
+  color: #173b62;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.kpi-intro {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.kpi-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #dce4ee;
+  border-radius: 10px;
+}
+
+.kpi-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  text-align: left;
+}
+
+.kpi-table th {
+  background: #173b62;
+  color: #ffffff;
+  padding: 15px 18px;
+  font-size: 14px;
+}
+
+.kpi-table td {
+  padding: 15px 18px;
+  border-bottom: 1px solid #e5eaf1;
+  font-size: 14px;
+  line-height: 1.6;
+  vertical-align: top;
+}
+
+.kpi-table td:first-child {
+  width: 32%;
+  color: #174a78;
+}
+
+.kpi-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.kpi-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.kpi-note {
+  background: #f8fafc;
+  border-left: 4px solid #3b82f6;
+  padding: 14px 18px;
+  margin-top: 20px;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .kpi-section {
+    padding: 0 10px;
+  }
+
+  .kpi-table th,
+  .kpi-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+}
   </style>
 </head>
 
@@ -332,6 +414,12 @@
       </tbody>
     </table>
   </div>
+  <p class="kpi-note">
+    <strong>Measurement approach:</strong> These are proposed product success
+    metrics. Baselines, targets, measurement periods, and actual results
+    should be established through product analytics and user evaluation.
+  </p>
+  </section>
 <section class="portfolio-section">
   <h2>Predictive Analytics &amp; Asset Lifecycle Decision Support</h2>
   <ul>
