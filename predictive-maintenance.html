@@ -418,6 +418,55 @@
     font-size: 13px;
   }
 }
+    .project-snapshot {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 25px 0 35px;
+  font-family: Arial, sans-serif;
+}
+
+.snapshot-item {
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #dce4ee;
+  border-radius: 10px;
+}
+
+.snapshot-label {
+  display: block;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.snapshot-item strong {
+  display: block;
+  color: #174a78;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.snapshot-item p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 7px 0 0;
+}
+
+@media (max-width: 750px) {
+  .project-snapshot {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .project-snapshot {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 
@@ -445,27 +494,31 @@
   <main>
     <div class="container">
 
-      <section>
-        <h2>At a glance</h2>
-        <div class="at-a-glance">
-          <div class="detail">
-            <span class="detail-label">Role</span>
-            <span class="detail-value">Product Manager</span>
-          </div>
-          <div class="detail">
-            <span class="detail-label">Product type</span>
-            <span class="detail-value">Enterprise asset-management analytics and predictive-maintenance capability</span>
-          </div>
-          <div class="detail">
-            <span class="detail-label">Primary users</span>
-            <span class="detail-value">Asset management, operations, maintenance, and capital-planning stakeholders</span>
-          </div>
-          <div class="detail">
-            <span class="detail-label">Outcome</span>
-            <span class="detail-value">Helped reduce unplanned operational downtime by 20%</span>
-          </div>
-        </div>
-      </section>
+    <section class="project-snapshot">
+      <div class="snapshot-item">
+        <span class="snapshot-label">MY ROLE</span>
+        <strong>AI Product Management</strong>
+        <p>Product ownership &amp; requirements definition</p>
+      </div>
+    
+      <div class="snapshot-item">
+        <span class="snapshot-label">PRODUCT DOMAIN</span>
+        <strong>Industrial Asset Intelligence</strong>
+        <p>Predictive maintenance &amp; asset lifecycle optimization</p>
+      </div>
+    
+      <div class="snapshot-item">
+        <span class="snapshot-label">AI CAPABILITIES</span>
+        <strong>Predictive AI · RAG · MCP</strong>
+        <p>Machine learning, conversational AI &amp; enterprise integration</p>
+      </div>
+    
+      <div class="snapshot-item">
+        <span class="snapshot-label">DELIVERY STAGE</span>
+        <strong>Working Demo</strong>
+        <p>AI capabilities evaluated with asset-management users</p>
+      </div>
+    </section>
 
       <section>
         <h2>Business problem</h2>
