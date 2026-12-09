@@ -1,4 +1,4 @@
-```html
+<html></html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -39,3 +39,468 @@
 
     .container {
       width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Navigation */
+
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+    }
+
+    .nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-link {
+      color: var(--teal);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-link:hover {
+      color: var(--navy);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 92px 0 72px;
+      background: linear-gradient(135deg, #eef7f8, #ffffff);
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+    }
+
+    h1 {
+      max-width: 820px;
+      font-size: clamp(2.3rem, 5vw, 4.5rem);
+      line-height: 1.08;
+      margin: 14px 0 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 18px;
+    }
+
+    h3 {
+      line-height: 1.35;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .button:hover {
+      background: var(--teal);
+      transform: translateY(-2px);
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--navy);
+      border: 1px solid var(--navy);
+    }
+
+    .button.secondary:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    /* General Sections */
+
+    section {
+      padding: 68px 0;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin: 0 0 28px;
+      max-width: 760px;
+    }
+
+    /* Selected Impact */
+
+    .selected-impact {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .impact-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px 24px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .impact-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 22px rgba(15, 39, 66, 0.08);
+    }
+
+    .impact-card h3 {
+      color: var(--teal);
+      font-size: 2.25rem;
+      margin: 0 0 8px;
+    }
+
+    .impact-card p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Selected Work */
+
+    .selected-work {
+      background: var(--paper);
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 26px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 22px rgba(15, 39, 66, 0.08);
+    }
+
+    .project-card h3 {
+      margin: 0 0 14px;
+      font-size: 1.2rem;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      margin: 0 0 22px;
+      flex-grow: 1;
+    }
+
+    .project-card a {
+      color: var(--teal);
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: auto;
+    }
+
+    .project-card a:hover {
+      color: var(--navy);
+      text-decoration: underline;
+    }
+
+    /* How I Work */
+
+    .how-i-work {
+      background: var(--white);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .how-i-work p {
+      max-width: 900px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin: 0;
+    }
+
+    /* Footer */
+
+    footer {
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    /* Accessibility */
+
+    a:focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 4px;
+    }
+
+    /* Responsive Design */
+
+    @media (max-width: 900px) {
+      .impact-grid,
+      .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-content {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero {
+        padding: 64px 0 48px;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .impact-grid,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h2 {
+        font-size: 1.75rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+
+  <nav aria-label="Main navigation">
+    <div class="container nav-content">
+      <a class="logo" href="/">Vibha Shukla</a>
+
+      <a
+        class="nav-link"
+        href="https://www.linkedin.com/in/vibha-shukla-pgp-ai-ml-business-applications-2040324"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+      <div class="container">
+
+        <p class="eyebrow">AI PRODUCT MANAGER | ENTERPRISE AI & SAAS</p>
+
+        <h1>
+          Building AI-powered products that turn complex business problems into better decisions.
+        </h1>
+
+        <p>
+          I drive AI product strategy, use-case definition, and requirements
+          development for enterprise products spanning predictive analytics,
+          generative AI, data platforms, and SaaS integrations. I partner with
+          engineering, data science, and business teams to translate technical
+          capabilities into practical product solutions and measurable business value.
+        </p>
+
+        <div class="buttons">
+          <a class="button" href="#work">View selected work</a>
+          <a class="button secondary" href="mailto:vibha.shukla@gmail.com">
+            Contact me
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Selected Impact -->
+
+    <section class="selected-impact">
+      <div class="container">
+
+        <h2>Selected Impact</h2>
+
+        <div class="impact-grid">
+
+          <div class="impact-card">
+            <h3>$55M+</h3>
+            <p>
+              Annual recurring revenue supported by an enterprise OEM integration platform.
+            </p>
+          </div>
+
+          <div class="impact-card">
+            <h3>75M+</h3>
+            <p>
+              Monthly transactions processed across 300+ transaction types and
+              25,000+ dealership endpoints.
+            </p>
+          </div>
+
+          <div class="impact-card">
+            <h3>15+</h3>
+            <p>
+              Automotive OEM integrations supported across an enterprise SaaS ecosystem.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+
+    <section class="selected-work" id="work">
+      <div class="container">
+
+        <h2>Selected Work</h2>
+
+        <p class="section-intro">
+          Selected AI product and enterprise platform initiatives.
+        </p>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+            <h3>AI-Powered Enterprise Asset Intelligence</h3>
+
+            <p>
+              Predictive maintenance, operate-versus-replace decision support,
+              RAG-based knowledge assistance, and enterprise MCP integration.
+            </p>
+
+            <a href="predictive-maintenance.html">
+              Read case study →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <h3>LLM Decision-Support MVP</h3>
+
+            <p>
+              An independent AI prototype exploring structured recommendations,
+              prompt guidelines, evaluation criteria, and responsible AI guardrails.
+            </p>
+
+            <a href="llm-decision-support.html">
+              Explore project →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <h3>Enterprise OEM Integration Platform</h3>
+
+            <p>
+              Product analytics, high-volume APIs, enterprise SaaS integrations,
+              roadmap prioritization, and platform delivery.
+            </p>
+
+            <a href="oem-platform.html">
+              Read case study →
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work -->
+
+    <section class="how-i-work">
+      <div class="container">
+
+        <h2>How I Work</h2>
+
+        <p>
+          I start by understanding customer problems, business workflows,
+          and operational constraints. I translate opportunities into
+          product requirements, AI use cases, success metrics, and
+          prioritized capabilities. Working closely with engineering,
+          data science, architecture, and business stakeholders, I help
+          shape solutions that are technically feasible, responsible,
+          usable, and aligned with measurable business outcomes.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+
+  <footer>
+    <div class="container">
+      © 2026 Vibha Shukla · Case studies use sanitized descriptions and representative visuals to protect confidential information.
+    </div>
+  </footer>
+
+</body>
+</html>
